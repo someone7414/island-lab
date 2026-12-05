@@ -1,0 +1,115 @@
+{
+  "minimum-wage-40000": {
+    "h1_zh": "基本工資調到四萬，會怎樣？", "h1_en": "What if the minimum wage were NT$40,000?",
+    "card_zh": "薪水變多、物價變貴，還是工作變少？", "card_en": "Higher pay, higher prices, or fewer jobs?",
+    "desc_zh": "模擬台灣基本工資從 29,500 元調到 40,000 元和 50,000 元：失業率、物價、實質薪資與貧富差距的變化。", "desc_en": "A simulated Taiwan raises the monthly minimum wage from NT$29,500 to NT$40,000 and NT$50,000. What happens to jobs, prices, real pay and inequality.",
+    "lede_zh": "2026 年台灣基本工資是每月 29,500 元，2027 年起調到 30,900 元。如果一口氣調到四萬，低薪工作者會變富有，還是會丟掉工作？", "lede_en": "Taiwan's minimum wage is NT$29,500 a month in 2026 and NT$30,900 from 2027. If it jumped to NT$40,000, would low-paid workers get richer, or lose their jobs?",
+    "sections": [
+      ["模型裡發生了什麼", "What happens in the model", "每個模擬居民都有一個「生產力」，代表他一個月能替公司創造多少價值。基本工資提高後，生產力低於新工資的工作開始賠錢，公司會慢慢裁掉一部分、也比較不願意雇用這些人。另一方面，留下來的低薪工作者拿到更多錢，而他們幾乎會把加薪全部花掉，這又帶動商店和餐廳的生意。公司把多出來的人事成本轉嫁到價格上，所以物價也會上漲。", "Every simulated resident has a productivity: how much value they create for an employer each month. When the minimum wage rises above that, the job starts losing money, so firms slowly cut some of these jobs and hire fewer people like them. Low-paid workers who keep their jobs earn more and spend nearly all of it, which helps shops and restaurants. Firms pass part of the higher wage bill on to prices."],
+      ["要看哪些數字", "What to watch", "失業率會不會上升、上升多少；實質月薪（扣掉物價上漲之後）是否真的變多；吉尼係數有沒有下降。也可以把地圖切到「工作」，看失業的人集中在哪些縣市：農業和服務業比重高的地方受到的衝擊比較大。", "Whether unemployment rises and by how much, whether real take-home pay (after price rises) actually goes up, and whether the Gini coefficient falls. Switch the map to Jobs to see where the unemployed are. Places with more farming and service work feel it more."],
+      ["這個模型沒考慮的事", "What the model leaves out", "真實世界的公司還可以減少工時、改用自動化、或吃掉利潤；勞工也可能因為加薪而更努力或更少跳槽。經濟學界對基本工資的就業效果一直有爭論，小幅調整通常影響不大，大幅調整的證據比較少。請把結果當作「方向」而不是預測。", "Real firms can also cut hours, automate, or accept lower profits, and better-paid workers may quit less and work harder. Economists still argue about the job effects of minimum wages. Small rises usually change little, and there is less evidence about very large ones. Read the results as a direction, not a forecast."]
+    ]
+  },
+  "basic-income": {
+    "h1_zh": "每人每月發一萬元，會怎樣？", "h1_en": "What if everyone got NT$10,000 a month?",
+    "card_zh": "全民基本收入：貧富差距、物價與國債。", "card_en": "Universal basic income: inequality, prices and debt.",
+    "desc_zh": "模擬台灣實施全民基本收入，每人每月 5,000 元或 10,000 元：貧富差距、物價、就業與政府負債的變化。", "desc_en": "A simulated Taiwan pays every resident NT$5,000 or NT$10,000 a month. Effects on inequality, prices, jobs and government debt.",
+    "lede_zh": "全民基本收入（UBI）就是不管有沒有工作、每個人都領一樣的錢。台灣有 2,340 萬人，每人每月一萬元，一年就是 2.8 兆元，大約是中央政府總預算的一倍。", "lede_en": "A universal basic income pays everyone the same amount, working or not. Taiwan has 23.4 million people, so NT$10,000 each per month is NT$2.8 trillion a year, roughly double the central government's budget.",
+    "sections": [
+      ["模型裡發生了什麼", "What happens in the model", "這筆錢在模型裡是借來的：稅率不變，差額變成政府負債。低收入的人拿到錢幾乎全部花掉，所以商店、餐廳和服務業的需求大增，公司開始搶人，失業率掉得很低。但工廠和員工的數量短期內變不出來，需求超過產能的部分就變成物價上漲，抵銷掉一部分的好處。", "In the model the money is borrowed: tax rates stay the same and the gap becomes government debt. Lower-income people spend nearly all of it, so demand for shops, restaurants and services jumps, firms compete for workers and unemployment falls very low. But the number of workers and factories cannot grow overnight, so spending beyond what the economy can produce turns into higher prices, which eats into the gain."],
+      ["要看哪些數字", "What to watch", "吉尼係數會明顯下降，因為每個人拿到同樣金額，對窮人來說比例大得多。同時看「政府新增負債」和「物價」：發得越多，通膨和負債就越高。可以試試在實驗室裡同時把所得稅調高，看能不能用稅收支應。", "The Gini coefficient drops clearly, because the same amount means much more to poorer households. Watch government debt and prices too: the bigger the payment, the higher both go. In the lab, try raising income tax at the same time to see whether taxes can pay for it."],
+      ["這個模型沒考慮的事", "What the model leaves out", "模擬居民不會因為領了錢就辭職或減少工時，也不會因為通膨預期而提早漲價。利率、匯率和政府借錢的成本都沒有模擬。真實的基本收入實驗多半規模小、時間短，對整個國家的影響仍然沒有定論。", "Simulated residents do not quit or cut their hours because of the payment, and nobody raises prices early in anticipation of inflation. Interest rates, the exchange rate and the cost of government borrowing are not modelled. Real basic income trials have mostly been small and short, so the effect on a whole country is still an open question."]
+    ]
+  },
+  "income-tax-rates": {
+    "h1_zh": "所得稅最高稅率調到 60%，會怎樣？", "h1_en": "What if the top income tax rate were 60%?",
+    "card_zh": "取消所得稅、維持現狀、對高所得加稅。", "card_en": "No income tax, today's rates, or taxing the rich.",
+    "desc_zh": "模擬台灣綜合所得稅取消、維持現行最高 40%、或提高到 60%：政府收入、貧富差距與經濟的變化。", "desc_en": "A simulated Taiwan scraps income tax, keeps today's 40% top rate, or raises it to 60%. Effects on revenue, inequality and the economy.",
+    "lede_zh": "台灣綜合所得稅分 5 個級距，從 5% 到 40%。大部分上班族扣掉免稅額和扣除額之後，實際稅負其實很低。那麼取消所得稅或加稅，影響會有多大？", "lede_en": "Taiwan's income tax has five brackets from 5% to 40%. After exemptions and deductions, most employees actually pay very little. So how much would scrapping it, or raising it, change?",
+    "sections": [
+      ["模型裡發生了什麼", "What happens in the model", "模型用月薪計算稅：月薪 35,000 元以下不用繳，往上分段課稅，最高級距套用你設定的稅率，其他級距等比例調整。加稅會讓高所得的人少花一點錢、政府多收一點錢；取消所得稅剛好相反。因為高所得的人本來就會把很大一部分收入存起來，所以對整體消費和就業的影響比較小。", "The model taxes monthly pay: nothing below NT$35,000, then rising bands, with the top band at the rate you choose and the lower bands scaled to match. A higher tax means high earners spend a little less and the government collects more. Scrapping it does the opposite. High earners save a large part of their income anyway, so the effect on total spending and jobs is fairly small."],
+      ["要看哪些數字", "What to watch", "主要看政府收支和吉尼係數。你會發現光靠調整最高稅率，能收到的錢有限，因為月薪超過 15 萬的人不多。想要籌錢做大事（例如全民基本收入），通常要動到中間級距或營業稅。", "Mainly the government budget and the Gini coefficient. Changing only the top rate raises limited money, because few people earn over NT$150,000 a month. Paying for something big, like a basic income, usually means touching the middle brackets or sales tax."],
+      ["這個模型沒考慮的事", "What the model leaves out", "真實世界的高所得者還有股利、資本利得、海外所得和各種節稅方法，稅率太高時也可能移居或改變報稅方式。模型裡大家都乖乖繳稅，也不會因為稅率改變而少工作。", "Real high earners also have dividends, capital gains, overseas income and ways to reduce tax, and may move or restructure when rates rise. In the model everyone pays in full and nobody works less because of the rate."]
+    ]
+  },
+  "new-virus-outbreak": {
+    "h1_zh": "新病毒來了，要不要封城？", "h1_en": "A new virus arrives. Should Taiwan lock down?",
+    "card_zh": "什麼都不做、口罩加疫苗、封城 90 天。", "card_en": "Do nothing, masks and vaccines, or a 90-day lockdown.",
+    "desc_zh": "模擬一種類似新冠的病毒（R0 約 3）在台灣爆發：不做防疫、戴口罩加打疫苗、封城 90 天，死亡人數與經濟損失的比較。", "desc_en": "A COVID-like virus (R0 about 3) breaks out in a simulated Taiwan. Comparing no measures, masks plus vaccines, and a 90-day lockdown on deaths and economic damage.",
+    "lede_zh": "病毒在桃園出現，每個感染者平均會再傳給 3 個人。疫苗要 90 天後才研發出來。你只有三個選擇，每一個都有代價。", "lede_en": "A virus appears in Taoyuan, and each infected person passes it to about three others. A vaccine will not be ready for 90 days. There are three choices, and each has a cost.",
+    "sections": [
+      ["模型裡發生了什麼", "What happens in the model", "病毒在同縣市內傳播最快，也會跟著人移動跳到其他地方。感染者有一部分會變成重症，需要住院；病床不夠時，重症的死亡率會上升。防疫規定降低接觸，但也讓商店和餐廳的生意變差：封城時大約一半的店做不了生意，很多人會失業。", "The virus spreads fastest within a city and jumps elsewhere as people travel. Some infections turn severe and need a hospital bed, and when beds run out more severe cases die. Health rules cut contacts but also hurt shops and restaurants. Under lockdown about half of them cannot trade, and many people lose their jobs."],
+      ["要看哪些數字", "What to watch", "比較死亡人數、失業率最高點和經濟產出最低點。不做防疫時疫情來得快、去得也快，但醫院會滿載；封城時死亡大幅減少，但失業率會衝很高，解封後才慢慢恢復。把地圖切到「健康」可以看到疫情從桃園擴散出去的樣子。", "Compare deaths, the unemployment peak and the low point of output. With no measures the wave comes and goes quickly but hospitals overflow. A lockdown cuts deaths sharply but sends unemployment very high until it ends. Switch the map to Health to watch the outbreak spread out from Taoyuan."],
+      ["這個模型沒考慮的事", "What the model leaves out", "模型裡的人不會因為害怕而自己減少出門，也沒有篩檢、追蹤和隔離。疫苗效果、重症比例和病床數都是簡化的估計值。現實中的防疫結果還取決於醫療量能、政府紓困和民眾配合度。", "Simulated people do not stay home out of fear on their own, and there is no testing, tracing or isolation. Vaccine effect, severity and bed numbers are simplified estimates. Real outcomes also depend on hospital capacity, government support and how well people comply."]
+    ]
+  },
+  "deadly-virus-border": {
+    "h1_zh": "致死率 3% 的病毒，要不要封鎖邊境？", "h1_en": "A virus that kills 3%. Close the border?",
+    "card_zh": "開放、檢疫、封鎖邊境加封城。", "card_en": "Open, quarantine, or close the border and lock down.",
+    "desc_zh": "模擬一種高致死率病毒（R0 約 2.2、致死率約 3%）在台灣爆發：邊境開放、入境檢疫加社交距離、封鎖邊境加封城的比較。", "desc_en": "A deadly virus (R0 about 2.2, fatality about 3%) breaks out in a simulated Taiwan. Comparing an open border, quarantine plus distancing, and a closed border plus lockdown.",
+    "lede_zh": "這種病毒傳播力比新冠低，但每 100 個感染者就有 3 個人死亡。島嶼的好處是邊境容易管，但台灣的經濟非常依賴出口和觀光。", "lede_en": "This virus spreads less easily than COVID, but three in every hundred infected people die. An island can control its border well, but Taiwan's economy depends heavily on exports and visitors.",
+    "sections": [
+      ["模型裡發生了什麼", "What happens in the model", "邊境開放時，除了島內傳播，還會不斷有境外移入的病例。入境檢疫可以擋下大部分，封鎖邊境則幾乎完全擋住，但觀光收入也跟著消失。再加上社交距離或封城，傳播就會被壓下來，直到 90 天後疫苗出現。", "With an open border, new cases keep arriving from abroad on top of local spread. Quarantine stops most of them and a closed border stops almost all, but visitor spending disappears with it. Add distancing or a lockdown and spread is held down until a vaccine arrives after 90 days."],
+      ["要看哪些數字", "What to watch", "這個情境的取捨非常極端：不做防疫的死亡人數可能是嚴格防疫的上百倍，但嚴格防疫的失業率和政府負債也最高。可以在實驗室裡試試看先封城、等疫苗出來再解封，是不是能兼顧兩邊。", "The trade-off here is stark. Deaths without measures can be a hundred times higher than with strict rules, yet strict rules bring the highest unemployment and debt. In the lab, try locking down first and reopening once the vaccine is out to see if you can get the best of both."],
+      ["這個模型沒考慮的事", "What the model leaves out", "這是一個假想的病毒，不代表任何真實疾病。真實世界中，致死率這麼高的疾病會讓人自發減少接觸，政府也會有紓困方案；模型沒有模擬這些。", "This is an imaginary virus and does not stand for any real disease. In reality, a disease this deadly would make people avoid each other on their own, and governments would offer relief. The model has neither."]
+    ]
+  },
+  "typhoon-landfall": {
+    "h1_zh": "強烈颱風從南部登陸，經濟會受多大影響？", "h1_en": "A strong typhoon hits southern Taiwan. How much does it cost?",
+    "card_zh": "農業受創、重建帶動營造業。", "card_en": "Farms take the hit, rebuilding lifts construction.",
+    "desc_zh": "模擬強烈颱風從屏東、高雄登陸，再加上花蓮地震：農業、營造業、就業與經濟產出的變化。", "desc_en": "A strong typhoon makes landfall in Pingtung and Kaohsiung, followed by a Hualien earthquake. Effects on farming, construction, jobs and output.",
+    "lede_zh": "台灣平均每年有三到四個颱風侵襲。一個強烈颱風帶來的損失，在全國經濟裡其實看得到多少？", "lede_en": "Three or four typhoons strike Taiwan in an average year. How much does one strong storm actually show up in the national economy?",
+    "sections": [
+      ["模型裡發生了什麼", "What happens in the model", "颱風經過的縣市，農業產能會大幅下降，商店、工廠和營造業也會暫停幾天，家庭存款受到損失。之後產能每天慢慢恢復，政府的重建支出會在幾個月內帶動營造業的需求。", "In counties the storm crosses, farm output collapses and shops, factories and building sites pause for a few days, while households lose some savings. Output then recovers day by day, and government rebuilding spending lifts demand for construction over the following months."],
+      ["要看哪些數字", "What to watch", "經濟產出會出現一個短暫的低點，然後回升，甚至因為重建而略高於平常。把地圖切到「收入」或「民心」，可以看到受災縣市和其他地方的差別，這比全國平均數字更能說明颱風的影響。", "Output shows a brief dip and then recovers, sometimes rising slightly above normal because of rebuilding. Switch the map to Income or Mood to compare hit counties with the rest. That says more about a typhoon than the national average does."],
+      ["這個模型沒考慮的事", "What the model leaves out", "模型沒有模擬人員傷亡、停電、水庫和交通中斷，也沒有保險理賠。農產品價格上漲只反映在整體物價裡，不會單獨顯示菜價。", "The model does not include injuries, power cuts, reservoirs, transport disruption or insurance payouts. Higher food prices only show up in the overall price level, not as vegetable prices on their own."]
+    ]
+  },
+  "chip-boom": {
+    "h1_zh": "AI 晶片訂單暴增，大家都會變有錢嗎？", "h1_en": "AI chip orders surge. Does everyone get richer?",
+    "card_zh": "出口大爆發時，誰受益最多？", "card_en": "Who gains most from an export boom?",
+    "desc_zh": "模擬全球 AI 晶片需求暴增，台灣出口訂單大幅成長：經濟產出、失業率、薪資與貧富差距的變化，以及同時減稅的效果。", "desc_en": "Global AI chip demand surges and Taiwan's export orders jump. Effects on output, unemployment, pay and inequality, with and without a tax cut.",
+    "lede_zh": "製造業約佔台灣就業的四分之一，出口又以電子產品為主。當全世界都在搶晶片，好處會不會流到每個人身上？", "lede_en": "Factories employ about a quarter of Taiwan's workers, and exports are mostly electronics. When the whole world wants chips, does the gain reach everyone?",
+    "sections": [
+      ["模型裡發生了什麼", "What happens in the model", "出口需求增加 22%，之後慢慢回落。工廠先開始招人，接著這些新收入花在商店、餐廳和服務上，帶動其他行業也需要人手。人手變搶手之後，薪資開始上升，物價也會跟著小漲。", "Export demand rises 22% and then slowly fades. Factories hire first, then the new income is spent in shops, restaurants and services, so other sectors need more staff too. As workers get scarce, wages start to rise and prices creep up."],
+      ["要看哪些數字", "What to watch", "經濟產出和失業率會改善得很明顯，政府稅收也增加。但吉尼係數不太會下降，因為工廠和辦公室員工的薪水本來就比較高。把地圖切到「工作」，新竹、桃園、台中一帶的變化最明顯。", "Output and unemployment improve clearly, and tax revenue rises. The Gini coefficient barely falls, though, because factory and office staff were already better paid. Switch the map to Jobs: Hsinchu, Taoyuan and Taichung change the most."],
+      ["這個模型沒考慮的事", "What the model leaves out", "真實的晶片業高度集中在少數公司，獲利大多變成企業盈餘和股東收入，而不是員工薪水。模型也沒有考慮台幣升值、房價上漲和水電供應等問題。", "The real chip industry is concentrated in a few companies, and most of the gain goes to profits and shareholders rather than wages. The model also ignores a stronger Taiwan dollar, rising house prices, and water and power supply."]
+    ]
+  },
+  "global-recession": {
+    "h1_zh": "全球經濟衰退，政府該怎麼救？", "h1_en": "A global recession hits. How should the government respond?",
+    "card_zh": "什麼都不做、提高失業給付、發現金。", "card_en": "Do nothing, raise jobless pay, or hand out cash.",
+    "desc_zh": "模擬全球景氣衰退，台灣出口減少 20% 長達 8 個月：比較不救、提高失業給付、每人每月發 5,000 元的效果。", "desc_en": "A global recession cuts Taiwan's exports by 20% for eight months. Comparing doing nothing, higher jobless pay, and a NT$5,000 monthly payment.",
+    "lede_zh": "2009 年金融海嘯時，台灣經濟一度衰退超過 8%，政府發了消費券。如果下一次衰退來臨，哪一種救法最有效？", "lede_en": "In the 2009 financial crisis Taiwan's economy shrank by more than 8% at the worst point, and the government handed out consumption vouchers. If another recession came, which response would work best?",
+    "sections": [
+      ["模型裡發生了什麼", "What happens in the model", "海外訂單減少後，工廠和部分辦公室工作先開始裁員。失業的人收入下降、少花錢，又讓商店和餐廳的生意變差，形成連鎖反應。提高失業給付可以讓失業者繼續消費；直接發現金則讓所有人都多花錢，撐住國內需求。", "With fewer overseas orders, factories and some office jobs cut staff first. People who lose their jobs earn and spend less, which hurts shops and restaurants in turn, so the damage spreads. Higher jobless pay keeps the unemployed spending, while cash for everyone props up domestic demand across the board."],
+      ["要看哪些數字", "What to watch", "比較失業率最高點、經濟產出最低點和政府新增負債。發現金的效果最明顯，但花的錢也最多；提高失業給付花得少，但幫助有限。可以在實驗室裡試試只發 3 個月，然後關掉。", "Compare the unemployment peak, the output low and new government debt. Cash handouts work most visibly but cost the most. Higher jobless pay costs less but helps less. In the lab, try paying for three months and then switching it off."],
+      ["這個模型沒考慮的事", "What the model leaves out", "台灣在衰退時還有央行降息、減班休息補貼、公共建設等工具，模型都沒有。消費券和現金在真實世界裡的效果也不完全一樣，有些人會把錢存起來。", "In a downturn Taiwan can also cut interest rates, subsidise reduced hours and speed up public works, none of which are in the model. Vouchers and cash also behave differently in reality, since some people save the money."]
+    ]
+  },
+  "_pages": {
+    "how": {
+      "h1_zh": "模型怎麼運作", "h1_en": "How the model works",
+      "desc_zh": "島嶼實驗室的模型說明：6,000 個模擬居民、六大產業、稅與福利、病毒傳播、颱風與地震，以及這個模型的限制。", "desc_en": "How Island Lab works: 6,000 simulated residents, six industries, taxes and benefits, virus spread, typhoons and earthquakes, and the model's limits.",
+      "lede_zh": "島嶼實驗室是一個「代理人基礎模型」：不是用幾條總體經濟公式，而是模擬很多個別的人，讓整體結果從他們的行為裡自己長出來。", "lede_en": "Island Lab is an agent-based model. Instead of a few economy-wide equations, it simulates many individual people and lets the big picture emerge from what they do.",
+      "sections": [
+        ["人", "People", "6,000 個模擬居民，每人代表大約 3,900 位真實的台灣人（以 2,340 萬人計）。他們依照各縣市的人口比例分布在 19 個縣市（不含離島），年齡結構接近台灣 2027 年的推估：約 11% 是兒童，21% 是 65 歲以上。每個人有年齡、所在地、是否在勞動市場、產業、生產力、薪水和存款。", "6,000 simulated residents, each standing for about 3,900 real people (out of 23.4 million). They are spread across 19 cities and counties in proportion to population (outlying islands left out), with an age mix close to projections for 2027: about 11% children and 21% aged 65 or over. Each has an age, a home, whether they are in the labour force, an industry, a productivity, a wage and savings."],
+        ["工作與薪水", "Jobs and pay", "就業的人分在六種產業：農業、製造、營造、商店餐飲、辦公室、醫療教育，比例依各縣市的產業結構調整（例如新竹的工廠多、雲林的農業多）。薪水大約是生產力的六成，但不能低於基本工資。公司每天比較「需求」和「人手」：需求比較多就從失業者裡找人，需求比較少就裁員，薪水太高、做不回本的工作也會慢慢消失。", "Workers are split across six industries: farming, factories, construction, shops and food, offices, and care and schools, weighted by each area's mix (Hsinchu has more factories, Yunlin more farms). Pay is about 60% of productivity but never below the minimum wage. Each day firms compare demand with staff: when demand is higher they hire from the unemployed, when it is lower they lay people off, and jobs that cost more than they earn slowly disappear."],
+        ["錢怎麼流動", "How money flows", "每個人每天把收入的一部分花掉：收入低的人花掉約九成，收入高的人只花一半左右，其餘存起來。這些消費變成各產業的需求，再加上出口和政府支出。需求超過產能時物價上漲，人事成本變高時公司也會漲價。政府收所得稅、營業稅和其他稅，支付退休金（每月 18,000 元）、失業給付（最多 6 個月）、全民現金和公共服務；收支差額累積成負債。", "Each day people spend part of their income: lower earners spend about 90%, higher earners about half, and the rest is saved. That spending becomes demand for each industry, alongside exports and government spending. When demand outruns capacity prices rise, and firms also raise prices when labour gets costlier. The government collects income tax, sales tax and other revenue, and pays pensions (NT$18,000 a month), jobless pay (up to six months), any cash payment and public services. The gap adds up as debt."],
+        ["病毒", "Viruses", "被感染的人先有 3 天潛伏期，之後平均傳染 7 天。每天接觸的人大多在同一縣市，少部分隨機分布在全台。感染力由 R0 決定，口罩、社交距離和封城會降低接觸。老年人比較容易變成重症；重症人數超過病床時，死亡率會上升。疫苗在病毒出現 90 天後才能施打，先打老年人，可以降低感染和重症的機率。康復的人有一段時間的免疫力，之後會慢慢消失。", "An infected person incubates for 3 days, then is infectious for about 7. Most daily contacts are in the same city or county, and some are anywhere in Taiwan. R0 sets how infectious a virus is, and masks, distancing and lockdowns cut contacts. Older people are more likely to become severely ill, and when severe cases outnumber beds more of them die. A vaccine becomes available 90 days after a virus appears, goes to older people first, and lowers the chance of infection and severe illness. Immunity after recovery fades over time."],
+        ["天災與景氣", "Disasters and the world economy", "颱風沿著路徑移動，經過的縣市產能會暫時下降，之後每天恢復一點，政府的重建支出會帶動營造業。地震只影響花蓮周邊。晶片大爆發和全球衰退會改變出口需求，主要影響製造業和辦公室工作。", "A typhoon moves along its track and temporarily cuts capacity in the counties it crosses, which then recovers a little each day, while rebuilding spending lifts construction. An earthquake only affects the area around Hualien. A chip boom or a global recession changes export demand, which mainly affects factories and office jobs."],
+        ["資料來源", "Data", "各縣市人口參考內政部 2025 年戶籍人口；基本工資為勞動部公告的 2026 年 29,500 元（2027 年 30,900 元）；所得稅級距參考財政部 5% 到 40% 五級稅率；失業給付參考就業保險六成、最長六個月；產業就業比例參考主計總處人力資源調查。行業生產力、消費傾向和疫情參數是為了讓模型合理運作而設定的估計值。", "County populations follow Ministry of the Interior household registration figures for 2025. The minimum wage is the Ministry of Labor's NT$29,500 for 2026 (NT$30,900 for 2027). Income tax bands follow the Ministry of Finance's five rates from 5% to 40%. Jobless pay follows employment insurance at 60% for up to six months. Industry shares follow DGBAS labour force surveys. Productivity, spending habits and disease settings are estimates chosen so the model behaves sensibly."],
+        ["限制", "Limits", "這是一個教學用的玩具模型，不是預測工具。它沒有利率、匯率、房地產、企業獲利、人口老化和遷移，也沒有政治。每次的結果都有亂數成分，同一個設定跑兩次會有些微差異。拿它來比較「這樣做和那樣做哪個比較好」最有用。", "This is a teaching toy, not a forecasting tool. It has no interest rates, exchange rate, housing, company profits, ageing, migration or politics. Every run involves chance, so the same setup can come out a little differently twice. It is most useful for comparing one choice with another."]
+      ]
+    },
+    "privacy": {
+      "h1_zh": "隱私權", "h1_en": "Privacy",
+      "desc_zh": "島嶼實驗室的隱私權說明。", "desc_en": "Island Lab privacy notice.",
+      "lede_zh": "模擬完全在你的瀏覽器裡執行，你調整的設定不會傳到任何伺服器。", "lede_en": "The simulation runs entirely in your browser. Nothing you set is sent to a server.",
+      "sections": [
+        ["我們存了什麼", "What we store", "只有你選擇的語言，存在瀏覽器的 localStorage 裡。我們沒有帳號系統，也不使用自己的 cookie 或分析工具。分享連結裡的設定只存在網址中。", "Only your language choice, kept in your browser's localStorage. There are no accounts, and we use no cookies or analytics of our own. Settings in a share link live only in the URL."],
+        ["第三方服務", "Third parties", "網站由 GitHub Pages 託管，GitHub 可能會記錄存取紀錄。右下角的 Buy Me a Coffee 按鈕會從 buymeacoffee.com 載入程式，如果你點擊或贊助，就適用他們的隱私權政策。", "The site is hosted on GitHub Pages, which may keep access logs. The Buy Me a Coffee button loads a script from buymeacoffee.com, and their privacy policy applies if you click it or donate."]
+      ]
+    }
+  }
+}
