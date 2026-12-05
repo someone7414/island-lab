@@ -1,0 +1,50 @@
+[
+  {"slug": "minimum-wage-40000", "tag": "econ", "days": 365,
+   "runs": [
+     {"zh": "維持 29,500", "en": "Keep NT$29,500", "params": {}},
+     {"zh": "調到 40,000", "en": "Raise to NT$40,000", "params": {"mw": 40000}, "link": true},
+     {"zh": "調到 50,000", "en": "Raise to NT$50,000", "params": {"mw": 50000}}
+   ]},
+  {"slug": "basic-income", "tag": "econ", "days": 365,
+   "runs": [
+     {"zh": "不發", "en": "No payment", "params": {}},
+     {"zh": "每人每月 5,000", "en": "NT$5,000 a month", "params": {"ubi": 5000}},
+     {"zh": "每人每月 10,000", "en": "NT$10,000 a month", "params": {"ubi": 10000}, "link": true}
+   ]},
+  {"slug": "income-tax-rates", "tag": "econ", "days": 365,
+   "runs": [
+     {"zh": "取消所得稅", "en": "No income tax", "params": {"tax": 0}},
+     {"zh": "現行（最高 40%）", "en": "Today (top 40%)", "params": {}},
+     {"zh": "最高 60%", "en": "Top rate 60%", "params": {"tax": 60}, "link": true}
+   ]},
+  {"slug": "new-virus-outbreak", "tag": "virus", "days": 365,
+   "runs": [
+     {"zh": "什麼都不做", "en": "Do nothing", "params": {}, "ev": ["covid.10"], "link": true},
+     {"zh": "口罩 + 疫苗", "en": "Masks + vaccines", "params": {"npi": 1, "vax": 0.5}, "ev": ["covid.10"]},
+     {"zh": "封城 90 天後改戴口罩", "en": "90-day lockdown, then masks", "params": {}, "ev": ["covid.10"], "at": [[20, {"npi": 3}], [110, {"npi": 1, "vax": 0.5}]]}
+   ]},
+  {"slug": "deadly-virus-border", "tag": "virus", "days": 365,
+   "runs": [
+     {"zh": "邊境開放", "en": "Border open", "params": {}, "ev": ["deadly.10"], "link": true},
+     {"zh": "入境檢疫 + 社交距離", "en": "Quarantine + distancing", "params": {"border": 1, "npi": 2, "vax": 0.5}, "ev": ["deadly.10"]},
+     {"zh": "封鎖邊境 + 封城", "en": "Closed border + lockdown", "params": {"border": 2, "npi": 3, "vax": 0.5}, "ev": ["deadly.10"]}
+   ]},
+  {"slug": "typhoon-landfall", "tag": "storm", "days": 365,
+   "runs": [
+     {"zh": "平常的一年", "en": "A normal year", "params": {}},
+     {"zh": "颱風從南部登陸", "en": "Typhoon hits the south", "params": {}, "ev": ["ty-s.20"], "link": true},
+     {"zh": "颱風加地震", "en": "Typhoon plus earthquake", "params": {}, "ev": ["ty-s.20", "quake.40"]}
+   ]},
+  {"slug": "chip-boom", "tag": "econ", "days": 365,
+   "runs": [
+     {"zh": "平常的一年", "en": "A normal year", "params": {}},
+     {"zh": "晶片大爆發", "en": "Chip boom", "params": {}, "ev": ["chip.10"], "link": true},
+     {"zh": "晶片大爆發 + 減稅", "en": "Chip boom + tax cut", "params": {"tax": 20}, "ev": ["chip.10"]}
+   ]},
+  {"slug": "global-recession", "tag": "econ", "days": 540,
+   "runs": [
+     {"zh": "什麼都不做", "en": "Do nothing", "params": {}, "ev": ["rec.10"], "link": true},
+     {"zh": "失業給付提高到 80%", "en": "Raise jobless pay to 80%", "params": {"ub": 80}, "ev": ["rec.10"]},
+     {"zh": "每人每月發 5,000", "en": "Hand out NT$5,000 a month", "params": {"ubi": 5000}, "ev": ["rec.10"]}
+   ]}
+]
